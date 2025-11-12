@@ -1,0 +1,43 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+}
+
+.header {
+  background-color: #f1f1f1;
+  text-align: center;
+  padding: 20px;
+  font-size: 35px;
+  font-weight: bold;
+}
+
+.row {
+  display: flex;
+}
+
+.column {
+  flex: 33.33%;
+  padding: 10px;
+  background-color: #aaa;
+  height: 400px;
+  text-align: left;
+  color: black;
+  font-weight: bold;
+}
+
+.footer {
+  background-color: #f1f1f1;
+  text-align: center;
+  padding: 10px;
+}
+
+/* Responsive layout */
+@media screen and (max-width: 600px) {
+  .row {
+    flex-direction: column;
+  }
+}
